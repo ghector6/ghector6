@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ghector6/">LinkedIn</a> ·
-  <a href="mailto:ghectormus@gmail.com">Email</a> ·
-  <a href="https://github.com/ghector6">GitHub</a>
+  <a href="https://www.linkedin.com/in/ghector6/"><img src="assets/social/linkedin.svg" alt="LinkedIn" height="28" /></a>
+  <a href="mailto:ghectormus@gmail.com"><img src="assets/social/email.svg" alt="Email" height="28" /></a>
+  <a href="https://github.com/ghector6"><img src="assets/social/github.svg" alt="GitHub" height="28" /></a>
 </p>
 
 ```text
